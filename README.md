@@ -5,7 +5,6 @@ Seja muito bem-vindo ao meu perfil no GitHub! Sou um desenvolvedor front-end em 
 ## 🚀 Sobre mim
 
 - 🎓 Atualmente estudando **Front-End**, com foco em HTML, CSS e JavaScript.
-- 🧠 Em breve iniciarei os estudos em **Back-End** para me tornar um desenvolvedor Full Stack completo.
 - 💡 Curioso, autodidata e motivado por desafios reais.
 - 🏋️‍♂️ Equilibro meus estudos com treinos diários, cuidando da saúde física e mental.
 - 🚀 Busco minha primeira oportunidade como Desenvolvedor Júnior e estou pronto para contribuir com projetos que impactem positivamente as pessoas.
