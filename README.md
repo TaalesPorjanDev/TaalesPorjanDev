@@ -4,7 +4,7 @@ Seja muito bem-vindo ao meu perfil no GitHub! Sou um desenvolvedor front-end em 
 
 ## 🚀 Sobre mim
 
-- 🖥️ Desenvolvedor Front-End com experiência em **Vue 3**, **Vuetify** e **Pinia**
+- 🖥️ Desenvolvedor Front-End com experiência em **Vue 3**, **Vuetify** , **Pinia** e **Axios**.
 - ⚡ Trabalho com **JavaScript** no dia a dia e estou estudando **TypeScript** e **React**
 - 🔗 Integro APIs REST utilizando **Axios**
 - 💡 Curioso, autodidata e motivado por desafios reais.
