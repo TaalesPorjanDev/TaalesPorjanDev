@@ -1,16 +1,15 @@
 # 👋 Olá, sou Tales Porjan!
 
-Sou Desenvolvedor Front-End, com experiência no desenvolvimento e manutenção de aplicações web utilizando React, TypeScript e JavaScript. Atualmente, estou aprofundando meus conhecimentos em Next.js e desenvolvimento Full Stack, explorando novas formas de construir aplicações modernas, responsivas e escaláveis.
+Sou Desenvolvedor Front-end, com experiência no desenvolvimento e manutenção de aplicações web utilizando **React.js**, **Next.js**, **TypeScript** e **Tailwind CSS**. Tenho foco na construção de componentes reutilizáveis, interfaces responsivas (mobile-first), integração com APIs REST e qualidade de código com testes automatizados.
 
 Aqui no meu GitHub compartilho projetos que fazem parte da minha trajetória como desenvolvedor, aplicando na prática conceitos de front-end, integração com APIs, autenticação, gerenciamento de estado e desenvolvimento web.
 
 ## 🚀 Sobre mim
 
-- 💻 Experiência com desenvolvimento Front-End utilizando React, TypeScript e JavaScript.
-- ⚡ Atualmente aprofundando conhecimentos em Next.js e desenvolvimento Full Stack.
-- 🔗 Experiência com APIs REST, autenticação, gerenciamento de estado e construção de interfaces responsivas.
-- 🛠️ Utilizo Git e GitHub para versionamento e organização dos meus projetos.
-- 📚 Estudante de Bacharelado em Tecnologia da Informação pela UNIVESP.
+- 💻 Experiência com desenvolvimento Front-end utilizando **React.js**, **Next.js**, **TypeScript** e **JavaScript**.
+- ⚡ Experiência com integração de **APIs REST**, autenticação **JWT**, gerenciamento de estado (**Zustand** / **Context API**) e testes automatizados com **Vitest**.
+- 🛠️ Utilizo **Git** e **GitHub** no dia a dia com branches, Pull Requests e quadros Kanban.
+- 📚 Estudante de Bacharelado em Tecnologia da Informação pela **UNIVESP**.
 - 🎯 Focado em evoluir continuamente como desenvolvedor e construir projetos que resolvam problemas reais.
 
 ## 🛠️ Tecnologias e Ferramentas
@@ -23,6 +22,7 @@ Aqui no meu GitHub compartilho projetos que fazem parte da minha trajetória com
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
@@ -30,16 +30,16 @@ Aqui no meu GitHub compartilho projetos que fazem parte da minha trajetória com
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </div>
 
+## 📌 Projetos em Destaque
 
+- 🔹 **Reserva Flow** *(Projeto Colaborativo)*  
+  Plataforma web desenvolvida com **Next.js, React.js, TypeScript, Tailwind CSS e shadcn/ui**, contando com mapa interativo via **Leaflet**, componentes reutilizáveis e gestão ágil em Kanban pelo GitHub Projects.
 
-## 🚀 Projetos em Destaque
+- 🔹 [Sistema Web de Gerenciamento de Inventário](https://github.com/TaalesPorjanDev/inventario-frontend) | [Ver projeto online](https://inventario-frontend-blush.vercel.app/login)  
+  Aplicação desenvolvida com **React.js, TypeScript, Vite e Zustand**, com operações CRUD completas, autenticação **JWT**, rotas privadas e testes automatizados com **Vitest**.
 
-- 🔹 [Service Flow](https://github.com/TaalesPorjanDev/service-flow) | [Ver projeto online](https://service-flow-nine.vercel.app/)  
-  Sistema web para gerenciamento de atendimentos de assistência técnica, desenvolvido com React, TypeScript e Tailwind CSS, com dashboard, cadastro de serviços, controle de status, pesquisa e filtros.
-
-- 🔹 [Meu Inventário](https://github.com/TaalesPorjanDev/inventario-frontend)  | [Ver projeto online](https://inventario-frontend-blush.vercel.app/login) 
-  Sistema web para gerenciamento de inventário desenvolvido com React e TypeScript, com autenticação JWT, operações CRUD, filtros, gerenciamento de estado com Zustand e interface responsiva.
-
+- 🔹 [Plataforma de Gerenciamento de Pets](https://github.com/TaalesPorjanDev/picles-spa) | [Back-end (API)](https://github.com/TaalesPorjanDev/picles-api)  
+  Sistema para cadastro e gestão de animais domésticos desenvolvido com **React.js, TypeScript, Zustand e JWT**, integrado a uma API REST em **NestJS**.
 
 ## 🌐 Onde me encontrar
 
@@ -51,6 +51,3 @@ Aqui no meu GitHub compartilho projetos que fazem parte da minha trajetória com
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </div>
-
-
-
